@@ -64,15 +64,6 @@ Skills: Excel | SQL | Python | Power BI
 
 
 
----
-
-## 📄 Project Documentation
-
-Complete Netflix Data Analytics Project Report:
-
-- [Download Project Documentation (PDF)](Meet_Patel_Netflix_Data_Analytics_Project_Report.pdf)
-
----
 
 ## 📊 Power BI Dashboard
 
@@ -83,10 +74,12 @@ Complete Netflix Data Analytics Project Report:
 ![Content Analysis](./netflix%20project/2.png)
 
 ---
-
-## 📁 Project Files
-
-All project files are available in the `netflix project` folder.
-
 ---
 
+## 📄 Project Documentation
+
+Complete Netflix Data Analytics Project Report:
+
+- [Download Project Documentation (PDF)](Meet_Patel_Netflix_Data_Analytics_Project_Report.pdf)
+
+---

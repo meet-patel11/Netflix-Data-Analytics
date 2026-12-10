@@ -62,3 +62,33 @@ Aspiring Data Analyst
 
 Skills: Excel | SQL | Python | Power BI
 
+
+
+---
+
+## 📄 Project Documentation
+
+Complete Netflix Data Analytics Project Report:
+
+- [Download Project Documentation (PDF)](Meet_Patel_Netflix_Data_Analytics_Project_Report.pdf)
+
+---
+
+## 📊 Power BI Dashboard
+
+### 1. Netflix Overview Dashboard
+
+![Netflix Overview](netflix%20project/Netflix%20overview.png)
+
+### 2. Netflix Content Analysis Dashboard
+
+![Content Analysis](netflix%20project/Content%20analysis.png)
+
+---
+
+## 📁 Project Files
+
+All project files are available in the `netflix project` folder.
+
+---
+

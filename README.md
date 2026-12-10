@@ -77,10 +77,10 @@ Complete Netflix Data Analytics Project Report:
 ## 📊 Power BI Dashboard
 
 ### 1. Netflix Overview
-![Netflix Overview](./netflix%20project/Netflix-Overview.png)
+![Netflix Overview](./netflix%20project/NetflixOverview.png)
 
 ### 2. Content Analysis
-![Content Analysis](./netflix%20project/Content-Analysis.png)
+![Content Analysis](./netflix%20project/ContentAnalysis.png)
 
 ---
 
